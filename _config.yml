@@ -13,6 +13,7 @@
 # theme                  : "minimal-mistakes-jekyll"
 # remote_theme           : "mmistakes/minimal-mistakes"
 minimal_mistakes_skin: "default" # "air", "aqua", "contrast", "dark", "dirt", "neon", "mint", "plum", "sunrise", "catppuccin_mocha", "catppuccin_latte", "catppuccin_frappe", "catppuccin_macchiato"
+
 # Site Settings
 locale                   : "es-ES"
 title                    : "Buenas Prácticas de Mantenimiento de Sistemas"
@@ -87,15 +88,7 @@ yandex_site_verification :
 baidu_site_verification  :
 
 # Social Sharing
-twitter:locale                   : "es-ES"
-title                    : "Buenas Prácticas de Mantenimiento de Sistemas"
-title_separator          : "-"
-subtitle                 : "Proyecto Final - Cuarto A - 2026"
-name                     : "Rossy Elida Churata Jinchuña"
-description              : "Sitio web estático sobre buenas prácticas de mantenimiento, soporte técnico y control de versiones en GitHub."
-url                      : "https://rossychurata.github.io"
-baseurl                  : "/ROSSY-ELIDA"
-repository               : "Rossychurata/ROSSY-ELIDA"
+twitter:
   username               :
 facebook:
   username               :
@@ -120,12 +113,12 @@ analytics:
 
 # Site Author
 author:
-  name             : "Your Name"
+  name             : "Rossy Elida Churata Jinchuña"
   avatar           : # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
-  bio              : "I am an **amazing** person."
-  location         : "Somewhere"
+  bio              : "Proyecto Final de Mantenimiento de Sistemas - Cuarto A - 2026"
+  location         : "Puno, Perú"
   email            :
-  # fediverse      : "@you@instance.social"  # used for fediverse:creator meta tag
+  # fediverse      : "rossyelidachuratajinchuna29@gmail.com"  # used for fediverse:creator meta tag
   links:
     - label: "Email"
       icon: "fas fa-fw fa-square-envelope"
@@ -141,7 +134,7 @@ author:
       # url: "https://facebook.com/"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
-      # url: "https://github.com/"
+      # url: "https://github.com/Rossychurata"
     - label: "Instagram"
       icon: "fab fa-fw fa-instagram"
       # url: "https://instagram.com/"
@@ -337,4 +330,3 @@ defaults:
       comments: # true
       share: true
       related: true
-
