@@ -1,38 +1,88 @@
 ---
 layout: splash
-header:
-  overlay_image: /ROSSY-ELIDA/assets/images/portada.png
-  overlay_filter: "0.4"
-  title: "Buenas Prácticas de Mantenimiento de Sistemas"
-  excerpt: "Proyecto Final - Cuarto A - 2026 · Administración y soporte técnico en GitHub Pages."
-  cta_label: "Ver Buenas Prácticas"
-  cta_url: /ROSSY-ELIDA/buenas-practicas/
-intro:
-  - excerpt: "Guía práctica sobre mantenimiento preventivo, soporte técnico y control de versiones."
-feature_row:
-  - image_path: /ROSSY-ELIDA/assets/images/mantenimiento.png
-    alt: "Mantenimiento Preventivo"
-    title: "Mantenimiento Preventivo"
-    excerpt: "Limpieza, respaldo y revisión periódica para evitar fallos en equipos y servicios."
-    url: /ROSSY-ELIDA/buenas-practicas/
-    btn_label: "Leer más"
-    btn_class: "btn--primary"
-  - image_path: /ROSSY-ELIDA/assets/images/git.png
-    alt: "Control de Versiones"
-    title: "Control de Versiones"
-    excerpt: "Gestión de cambios y despliegues ordenados con Git y GitHub."
-    url: /ROSSY-ELIDA/buenas-practicas/
-    btn_label: "Ver detalles"
-    btn_class: "btn--primary"
-  - image_path: /ROSSY-ELIDA/assets/images/soporte.png
-    alt: "Soporte Técnico"
-    title: "Soporte Técnico"
-    excerpt: "Diagnóstico rápido y documentación clara de incidencias del sistema."
-    url: /ROSSY-ELIDA/buenas-practicas/
-    btn_label: "Explorar"
-    btn_class: "btn--primary"
+permalink: /
 ---
 
-{% include feature_row id="intro" type="center" %}
+<style>
+  .hero-banner {
+    background-color: #1f242d;
+    background-image: linear-gradient(rgba(15, 20, 28, 0.65), rgba(15, 20, 28, 0.65)), url("assets/images/portada.png");
+    background-size: cover;
+    background-position: center;
+    color: #ffffff;
+    padding: 56px 24px;
+    border-radius: 6px;
+    margin-bottom: 32px;
+  }
+  .hero-banner h1 {
+    color: #ffffff;
+    margin-top: 0;
+  }
+  .hero-btn {
+    display: inline-block;
+    background-color: #2b8cbe;
+    color: #ffffff !important;
+    padding: 10px 18px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 12px;
+  }
+  .cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+  }
+  .card-box {
+    border: 1px solid #e1e4e8;
+    border-radius: 6px;
+    padding: 16px;
+    background: #ffffff;
+  }
+  .card-box img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 4px;
+    display: block;
+    margin-bottom: 12px;
+  }
+  .card-btn {
+    display: inline-block;
+    background-color: #494e52;
+    color: #ffffff !important;
+    padding: 8px 14px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 0.9em;
+  }
+</style>
 
-{% include feature_row %}
+<div class="hero-banner">
+  <h1>Buenas Prácticas de Mantenimiento de Sistemas</h1>
+  <p>Guía práctica sobre mantenimiento preventivo, control de versiones y soporte técnico.</p>
+  <a class="hero-btn" href="buenas-practicas/">Ver Buenas Prácticas</a>
+</div>
+
+<div class="cards-grid">
+  <div class="card-box">
+    <img src="assets/images/mantenimiento.png" alt="Mantenimiento Preventivo">
+    <h2>Mantenimiento Preventivo</h2>
+    <p>Limpieza, respaldo y revisión periódica para evitar fallos en equipos y servicios.</p>
+    <a class="card-btn" href="buenas-practicas/#mantenimiento-preventivo">Leer más</a>
+  </div>
+
+  <div class="card-box">
+    <img src="assets/images/git.png" alt="Control de Versiones">
+    <h2>Control de Versiones</h2>
+    <p>Gestión de cambios y despliegues ordenados con Git y GitHub.</p>
+    <a class="card-btn" href="buenas-practicas/#control-de-versiones">Ver detalles</a>
+  </div>
+
+  <div class="card-box">
+    <img src="assets/images/soporte.png" alt="Soporte Técnico">
+    <h2>Soporte Técnico</h2>
+    <p>Diagnóstico rápido y documentación clara de incidencias del sistema.</p>
+    <a class="card-btn" href="buenas-practicas/#soporte-tecnico">Explorar</a>
+  </div>
+</div>
