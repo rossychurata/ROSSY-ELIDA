@@ -6,9 +6,9 @@ author_profile: true
 ---
 
 ## Presentación del Proyecto
-* **Autora:** Rossy Elida Churata Jinchuña
-* **Proyecto:** Proyecto Final de Buenas Prácticas de Mantenimiento de Sistemas de Información
-* **Entorno:** Sitio web estático en Jekyll alojado en GitHub (`ROSSY-ELIDA`)
+- **Autora:** Rossy Elida Churata Jinchuña
+- **Proyecto:** Proyecto Final de Buenas Prácticas de Mantenimiento de Sistemas de Información
+- **Entorno:** Sitio web estático en Jekyll alojado en GitHub (`ROSSY-ELIDA`)
 
 ## Buenas Prácticas Aplicadas
 1. **Control de versiones:** Registro de cambios mediante *commits* claros y descriptivos antes de hacer *push*.
@@ -16,14 +16,15 @@ author_profile: true
 3. **Verificación continua:** Revisión de textos, rutas de imágenes y despliegue antes de presentar el avance.
 
 ## Estructura del Repositorio
-* `_config.yml`: Configuración general del sitio, título, descripción, autor y URL.
-* `index.html`: Página principal de entrada del sitio web.
-* `assets/`: Carpeta destinada a imágenes, estilos y recursos del proyecto.
-* `_layouts/`, `_includes/` y `_data/`: Plantillas, fragmentos reutilizables y archivos de datos del tema.
+- `_config.yml`: Configuración general del sitio, título, descripción, autor y URL.
+- `index.html`: Página principal de entrada del sitio web.
+- `assets/`: Carpeta destinada a imágenes, estilos y recursos del proyecto.
+- `_layouts/`, `_includes/` y `_data/`: Plantillas, fragmentos reutilizables y archivos de datos del tema.
 
 ## Evidencias y Mantenimiento
-* **Actualizaciones realizadas:** Personalización de datos del sitio en `_config.yml` y creación de documentación del proyecto final.
-* **Próximos pasos:** Agregar capturas o evidencias propias en `assets/` y subir los cambios al repositorio.
+- **Actualizaciones realizadas:** Personalización de datos del sitio en `_config.yml` y creación de documentación del proyecto final.
+- **Próximos pasos:** Agregar capturas o evidencias propias en `assets/` y subir los cambios al repositorio.
+
 ## Mantenimiento Preventivo
 
 El mantenimiento preventivo consiste en realizar revisiones y ajustes planificados antes de que ocurran fallos, prolongando la vida útil de los equipos, reduciendo tiempos de inactividad y protegiendo la información.
@@ -43,6 +44,7 @@ El mantenimiento preventivo consiste en realizar revisiones y ajustes planificad
 - **Mensual:** Revisar espacio en disco, actualizaciones pendientes, estado del antivirus y verificación de copias de seguridad.
 - **Cada 3 a 6 meses:** Realizar limpieza física más profunda, revisión de temperaturas y depuración de software/archivos antiguos.
 - **Registro de control:** Llevar un pequeño registro con fecha, responsable, equipo o servicio intervenido y observaciones.
+
 ## Control de Versiones
 
 El control de versiones permite registrar cada cambio realizado en el código, la configuración o la documentación del proyecto, facilitando el trabajo ordenado, la trazabilidad y la recuperación ante errores.
