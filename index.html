@@ -1,36 +1,38 @@
 ---
 layout: splash
-permalink: /
 header:
-  overlay_color: "#222"
-  overlay_filter: 0.45
   overlay_image: /ROSSY-ELIDA/assets/images/portada.png
-  actions:
-    - label: "Ver Buenas Prácticas"
-      url: "/ROSSY-ELIDA/buenas-practicas/"
-excerpt: "Guía práctica sobre mantenimiento preventivo, control de versiones y soporte técnico."
+  overlay_filter: "0.4"
+  title: "Buenas Prácticas de Mantenimiento de Sistemas"
+  excerpt: "Proyecto Final - Cuarto A - 2026 · Administración y soporte técnico en GitHub Pages."
+  cta_label: "Ver Buenas Prácticas"
+  cta_url: /ROSSY-ELIDA/buenas-practicas/
+intro:
+  - excerpt: "Guía práctica sobre mantenimiento preventivo, soporte técnico y control de versiones."
 feature_row:
   - image_path: /ROSSY-ELIDA/assets/images/mantenimiento.png
     alt: "Mantenimiento Preventivo"
     title: "Mantenimiento Preventivo"
     excerpt: "Limpieza, respaldo y revisión periódica para evitar fallos en equipos y servicios."
-    url: "/ROSSY-ELIDA/buenas-practicas/#mantenimiento-preventivo"
+    url: /ROSSY-ELIDA/buenas-practicas/
     btn_label: "Leer más"
     btn_class: "btn--primary"
   - image_path: /ROSSY-ELIDA/assets/images/git.png
     alt: "Control de Versiones"
     title: "Control de Versiones"
     excerpt: "Gestión de cambios y despliegues ordenados con Git y GitHub."
-    url: "/ROSSY-ELIDA/buenas-practicas/#control-de-versiones"
+    url: /ROSSY-ELIDA/buenas-practicas/
     btn_label: "Ver detalles"
     btn_class: "btn--primary"
   - image_path: /ROSSY-ELIDA/assets/images/soporte.png
     alt: "Soporte Técnico"
     title: "Soporte Técnico"
     excerpt: "Diagnóstico rápido y documentación clara de incidencias del sistema."
-    url: "/ROSSY-ELIDA/buenas-practicas/#soporte-tecnico"
+    url: /ROSSY-ELIDA/buenas-practicas/
     btn_label: "Explorar"
     btn_class: "btn--primary"
 ---
+
+{% include feature_row id="intro" type="center" %}
 
 {% include feature_row %}
