@@ -1,4 +1,38 @@
 ---
-layout: home
-author_profile: true
+layout: splash
+header:
+  overlay_image: /assets/images/portada.jpg
+  overlay_filter: "0.4"
+  title: "Buenas Prácticas de Mantenimiento de Sistemas"
+  excerpt: "Proyecto Final - Cuarto A - 2026 · Administración y soporte técnico en GitHub Pages."
+  cta_label: "Ver Buenas Prácticas"
+  cta_url: "/buenas-practicas/"
+intro:
+  - excerpt: "Guía práctica sobre mantenimiento preventivo, soporte técnico y control de versiones."
+feature_row:
+  - image_path: /assets/images/mantenimiento.jpg
+    alt: "Mantenimiento Preventivo"
+    title: "Mantenimiento Preventivo"
+    excerpt: "Limpieza, respaldo y revisión periódica para evitar fallos en equipos y servicios."
+    url: "/buenas-practicas/"
+    btn_label: "Leer más"
+    btn_class: "btn--primary"
+  - image_path: /assets/images/git.jpg
+    alt: "Control de Versiones"
+    title: "Control de Versiones"
+    excerpt: "Gestión de cambios y despliegues ordenados con Git y GitHub."
+    url: "/buenas-practicas/"
+    btn_label: "Ver detalles"
+    btn_class: "btn--primary"
+  - image_path: /assets/images/soporte.jpg
+    alt: "Soporte Técnico"
+    title: "Soporte Técnico"
+    excerpt: "Diagnóstico rápido y documentación clara de incidencias del sistema."
+    url: "/buenas-practicas/"
+    btn_label: "Explorar"
+    btn_class: "btn--primary"
 ---
+
+{% include feature_row id="intro" type="center" %}
+
+{% include feature_row %}
