@@ -15,16 +15,15 @@
 minimal_mistakes_skin    : "default" # "air", "aqua", "contrast", "dark", "dirt", "neon", "mint", "plum", "sunrise", "catppuccin_latte", "catppuccin_mocha"
 
 # Site Settings
-locale                   : "en-US"
-direction                : # "ltr" (default), "rtl" # set the direction of the page
-title                    : "Site Title"
+locale                   : "es-ES"
+title                    : "Buenas Prácticas de Mantenimiento de Sistemas"
 title_separator          : "-"
-subtitle                 : # site tagline that appears below site title in masthead
-name                     : "Your Name"
-description              : "An amazing website."
-url                      : # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
-baseurl                  : # the subpath of your site, e.g. "/blog"
-repository               : # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
+subtitle                 : "Proyecto Final - Cuarto A - 2026"
+name                     : "Rossy Elida Churata Jinchuña"
+description              : "Sitio web estático sobre buenas prácticas de mantenimiento, soporte técnico y control de versiones en GitHub."
+url                      : "https://rossychurata.github.io"
+baseurl                  : "/ROSSY-ELIDA"
+repository               : "Rossychurata/ROSSY-ELIDA"
 teaser                   : # path of fallback teaser image, e.g. "/assets/images/500x300.png"
 logo                     : # path of logo image to display in the masthead, e.g. "/assets/images/88x88.png"
 masthead_title           : # overrides the website title displayed in the masthead, use " " for no title
@@ -89,7 +88,15 @@ yandex_site_verification :
 baidu_site_verification  :
 
 # Social Sharing
-twitter:
+twitter:locale                   : "es-ES"
+title                    : "Buenas Prácticas de Mantenimiento de Sistemas"
+title_separator          : "-"
+subtitle                 : "Proyecto Final - Cuarto A - 2026"
+name                     : "Rossy Elida Churata Jinchuña"
+description              : "Sitio web estático sobre buenas prácticas de mantenimiento, soporte técnico y control de versiones en GitHub."
+url                      : "https://rossychurata.github.io"
+baseurl                  : "/ROSSY-ELIDA"
+repository               : "Rossychurata/ROSSY-ELIDA"
   username               :
 facebook:
   username               :
